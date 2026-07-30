@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <center><img src="Logotipo_Perla_del_Ulúa.jpg" width="300"</center>
+    <title>Instituto Gubernamental Perla del Ulúa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f9ff;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+        header {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #0066cc;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            padding: 5px 0;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .main-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            scroll-margin-top: 70px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #004080;
+            margin-top: 0;
+        }
+
+        /* --- CUADRÍCULA EN MÚLTIPLES SUB-COLUMNAS PARA LAS CARRERAS --- */
+        .grid-carreras {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card-carrera-sub {
+            background: #ffffff;
+            border-left: 5px solid #0066cc;
+            border-radius: 6px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card-carrera-sub:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .card-carrera-sub h3 {
+            margin: 0 0 8px 0;
+            color: #004080;
+            font-size: 1.1rem;
+        }
+
+        .card-carrera-sub a {
+            display: inline-block;
+            margin-top: 8px;
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .card-carrera-sub a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Instituto Gubernamental Perla del Ulúa</h1>
+        <p>Formando líderes con valores y excelencia académica</p>
+    </header>
+
+    <nav>
+        <a href="#carreras">Carreras</a>
+        <a href="#profesores">Profesores</a>
+        <a href="#historia">Historia</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="main-container">
+
+        <!-- SECCIÓN SUPERIOR: CARRERAS EN MÚLTIPLES SUB-COLUMNAS -->
+        <section id="carreras">
+            <h2>Nuestra Oferta Académica</h2>
+            <div class="grid-carreras">
+                <div class="card-carrera-sub">
+                    <h3>Ciencias y Letras</h3>
+                    <p>Formación integral en ciencias naturales, exactas y sociales.</p>
+                    <a href="#ciencias">Ver detalles &rarr;</a>
+                </div>
+
+                <div class="card-carrera-sub">
+                    <h3>Informática</h3>
+                    <p>Desarrollo de software, redes, computación y tecnología.</p>
+                    <a href="#informatica">Ver detalles &rarr;</a>
+                </div>
+
+                <div class="card-carrera-sub">
+                    <h3>Robótica</h3>
+                    <p>Diseño, automatización y construcción de sistemas robotizados.</p>
+                    <a href="#robotica">Ver detalles &rarr;</a>
+                </div>
+
+                <div class="card-carrera-sub">
+                    <h3>Administración</h3>
+                    <p>Gestión empresarial, proyectos y emprendimiento.</p>
+                    <a href="#administracion">Ver detalles &rarr;</a>
+                </div>
+
+                <div class="card-carrera-sub">
+                    <h3>Contaduría y Finanzas</h3>
+                    <p>Análisis financiero, contabilidad y auditoría empresarial.</p>
+                    <a href="#finanzas">Ver detalles &rarr;</a>
+                </div>
+
+                <div class="card-carrera-sub">
+                    <h3>Bachillerato Bilingüe</h3>
+                    <p>Competencias avanzadas en comunicación en idioma inglés.</p>
+                    <a href="#bilingue">Ver detalles &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIONES CON EL DETALLE DE CADA CARRERA -->
+        <section id="ciencias" class="card">
+            <h2>Bachillerato en Ciencias y Letras</h2>
+            <p>Es una opción educativa que se ofrece en el nivel medio en Honduras. Este programa tiene como objetivo proporcionar a los estudiantes una formación integral que les permita desarrollar habilidades en diversas áreas del conocimiento, incluyendo:</p>
+            <ul>
+                <li><strong>Ciencias Naturales:</strong> Física, Química, Biología.</li>
+                <li><strong>Matemáticas:</strong> Fundamentos matemáticos y su aplicación.</li>
+                <li><strong>Ciencias Sociales:</strong> Historia, Geografía, y estudios culturales.</li>
+                <li><strong>Lenguaje y Comunicación:</strong> Desarrollo de habilidades de expresión oral y escrita.</li>
+            </ul>
+        </section>
+
+        <section id="informatica" class="card">
+            <h2>Bachillerato en Informática</h2>
+            <p>¿Te has puesto a pensar lo indispensable que se ha vuelto la informática en tu vida cotidiana? Está presente desde el momento mismo en que le mandas un mensaje a un amigo, hasta incluso cuando programas una alarma en el teléfono móvil para levantarte a tiempo.</p>
+            <p>La Informática es la rama que estudia el hardware, las redes de datos y el software necesarios para tratar información de forma automática.</p>
+            <p>Su área de aplicación no tiene límites: se utiliza en la gestión de negocios, en el almacenamiento de información, en el control de procesos, en las comunicaciones, en los transportes, en la medicina y en muchos otros sectores.</p>
+            <p>La informática abarca también los principales fundamentos de las ciencias de la computación, como la programación para el desarrollo de software, la arquitectura de las computadoras, las redes como Internet y la inteligencia artificial.</p>
+        </section>
+
+        <section id="robotica" class="card">
+            <h2>Bachillerato en Robótica</h2>
+            <p>La robótica es una ciencia o rama de la tecnología que estudia el análisis, diseño, construcción y aplicación de robots, los cuales son capaces de desempeñar tareas realizadas por el ser humano, principalmente laboriosas, repetitivas o peligrosas.</p>
+            <p>Las ciencias y tecnologías de las que se apoya la robótica principalmente son: Mecánica, Electrónica, Control Automático y los Sistemas Computacionales, que en conjunto integran sistemas robotizados.</p>
+        </section>
+
+        <section id="administracion" class="card">
+            <h2>Bachillerato en Administración de Empresas</h2>
+            <p>Proporciona herramientas de gestión, contabilidad y finanzas para formar futuros líderes en el ámbito empresarial. Desarrolla competencias en gestión de proyectos, análisis de datos, innovación, sostenibilidad y emprendimiento, capacitando al estudiante para interactuar con equipos multidisciplinarios aplicando criterios de eficacia y eficiencia.</p>
+        </section>
+
+        <section id="finanzas" class="card">
+            <h2>Bachillerato en Contaduría y Finanzas</h2>
+            <p>La carrera de Contaduría y Finanzas es una profesión que tiene como fin satisfacer necesidades de la sociedad mediante la medición, evaluación, ordenamiento, análisis e interpretación de la realidad económica de las empresas o los individuos.</p>
+            <p>Esta carrera enseña sobre las áreas: contable, auditoría, costos, finanzas, fiscal y comercio exterior.</p>
+        </section>
+
+        <section id="bilingue" class="card">
+            <h2>Bachillerato Bilingüe</h2>
+            <p>Desarrolla competencias lingüísticas avanzadas en el idioma inglés, preparando a los estudiantes con las herramientas comunicativas necesarias para destacar en un mundo globalizado y competitivo.</p>
+        </section>
+
+        <!-- OTROS SECTORES DEL SITIO -->
+        <section id="profesores" class="card">
+            <h2>Profesores</h2>
+            <ul>
+                <li>Lic. María López - Matemáticas</li>
+                <li>Ing. Carlos Martínez - Informática</li>
+                <li>Lic. Ana Gómez - Español</li>
+                <li>Lic. José Hernández - Ciencias Sociales</li>
+                <li>Lic. Laura Castillo - Inglés</li>
+                <li>Ing. Roberto Díaz - Electricidad</li>
+                <li>Ing. Fernanda Torres - Mecánica Automotriz</li>
+            </ul>
+        </section>
+
+        <section id="historia" class="card">
+            <h2>Historia</h2>
+            <p>Instituto Gubernamental Perla del Ulúa
+
+En el año 1979 existían en la ciudad de El Progreso tres Institutos de Educación Secundaria. Todos estos centros eran de carácter privado. No había en el Municipio ningún instituto publico que supliera la demanda de estudiantes con escasos recursos que anhelan estudios secundarios, por esa razón un grupo de ciudadanos miembros de distintas organizaciones populares del municipio decidieron convocar a una reunión con los diferentes sectores para iniciar las gestiones de un instituto publico y fue así que en el mes de septiembre del año 1979. Se realiza la primera reunión en la biblioteca publica “Juan Ramón Molina” en la que asisten representantes de los sindicatos como el SITRACOAGS, SITRATERCO, SITRASANAA, SITRAMEDHYS, ANAVELH, para mencionar algunos.
+
+Entre las organizaciones campesinas estuvieron presentes la ANACH, UNC, FEOCRAH, EACTS, Ligas Campesinas, sin faltar también los colegios magisteriales como el COLPROSUMAH, COPEMH y el PRICHMA y la participación decidida de organizaciones estudiantiles como: FESE, FES, CLES y ASEULIPRO. A esta primera reunión asisten destacados dirigentes como: Dagoberto Padilla (QDDG), José Santos García (QDDG), Gilberto Barahona, Francisco Meza, Mario Escobar, José Facundo Castellanos, Fausto Orellana Luna, José Quiroz, Nicolás Al cerro, Omar Edgardo Rivera, Sócrates Saúl Coello, Héctor Antonio Mejía, Araminta Pereira, Mario Mendoza (QDDG), Orlando Turcios Gálvez (QDDG), Venancio Bardales, Marina Torres y el Profesos Herminio Al cerro Cáliz (QDDG). Producto de esa primera reunión se funda el “Frente Pro-Oficialización de un Instituto de Secundario en El Progreso” y se elige su junta directiva, encabezado por el Perito Mercantil Dagoberto Padilla Escoto y como tarea inmediata se elabora el planteamiento a la Secretaria de Educación Publica para oficializar uno de los institutos privados de la ciudad, para iniciar las gestiones viaja una comisión a la capital con el fin de entrevistarse con el Ministro de Educación el Dr. Eugenio Matute Manizales a quien se le propone la necesidad impostergable de que la comunidad Progreseña cuente con un Instituto Oficial, y para justificar dicha petición se le presenta un censo de la población estudiantil existente en los diferentes barrios, colonias y aldeas del municipio.
+
+A su regreso la comisión visita a los propietarios de los colegios privados para ver la posibilidad de comprar uno de ellos y convertirlo en Instituto Público; sin embargo los costos para este fin demasiado elevados y el Ministerio de Educación no tenían capacidad de comprar. Como resultado de las gestiones, presiones y lucha de los distintos sectores populares, se logra que el gobierno se comprometa a financiar un Instituto con la categoría de semioficial. Sucedió en el mes de febrero y a principios de Marzo del año 1980. No obstante se pedía como condición que el frente Pro– Funcionamiento del Instituto proporcionara el local, mobiliario y que los maestros laborarían por la mitad del sueldo y es así como se nombra el personal administrativo, técnico docente y de servicio, teniendo como primer director al Prof. Herminio Al cerro Calix, Subdirector al Prof. Omar Edgardo Rivera, Secretario al Prof. Carlos Adán Rivera, Auxiliar de contabilidad al Perito Mercantil Dagoberto Padilla Escoto. Los primeros docentes que iniciaron labores en el Instituto del Pueblo fueron: Irma Esperanza Palao, María del Carmen Villatoro, Merli Calix de Villeda, Ana Veri García, María Teresa Santos, José Antonio Barahona, Orlando Turcios Gálvez, Manuel Arturo Bueso (QDDG), Sócrates Saúl Coello, Roberto Sorto, y Daysi Ondina Banegas, en el personal de aseo y vigilancia trabajaron Yolanda Rosado y Obdulio Caballero.
+
+El inicio de Labores
+
+Los del incipiente Instituto Oficial fueron muy difíciles, pero aun así comienza a laborar en el centro comunal del barrio San Antonio de Penjamo el 17 de Marzo de 1980 fecha Histórica que hoy estamos rememorando. El Instituto contaba con dos jornadas: una matutina y una nocturna con una matricula de 420 alumnos entre las dos jornadas. En el mes de Septiembre de ese mismo año, se traslada a la Escuela Jaime O’ Leary gracias a la colaboración de la directora la Profa. Araminta Salmerón. El compromiso de las autoridades del Instituto era terminar las aulas de dos módulos inconclusos, pero aun así el colegio comenzó a funcionar con seis secciones de primer curso, tres en la jornada diurna y tres en la jornada nocturna. Para 1981 siendo presidente provisional el General Policarpo Paz García y Ministro de Educación el Prof. Rafael Pineda Ponce, se firma el decreto que convierte al Instituto Perla del Ulúa en un Instituto de carácter Oficial, continuando su crecimiento progresivo hasta las fechas actuales. Posteriormente se inicia la escrituración del terreno que había sido donado en la gestión municipal del recordado alcalde Rigoberto Delgado Mangandí y con ello se inicia la construcción del complejo Educativo durante el gobierno de José Simón Azcona, siendo inaugurado las actuales instituciones en el año 1987.
+
+El Perla del Ulúa ha sido bastión fundamental en la educación de la ciudad, por el han recibido instrucción y enseñanza centenares de estudiantes jóvenes y adultos. Es así como se ha hecho un recorrido por las principales facetas desde su fundación hasta la actualidad. El Perla se ha constituido en baluarte de la enseñanza popular en la ciudad de El Progreso. Por eso es el instituto del pueblo y se rinde homenaje a sus primeros fundadores y a todos con su esfuerzo lo han engrandecido.</p>
+        </section>
+
+        <section id="contacto" class="card">
+            <h2>Contacto</h2>
+            <p><strong>Dirección:</strong> El Progreso, Yoro, Honduras</p>
+            <p><strong>Teléfono:</strong> +504 1234-5678</p>
+            <p><strong>Email:</strong> info@perladelulua.edu.hn</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Instituto Gubernamental Perla del Ulúa - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
